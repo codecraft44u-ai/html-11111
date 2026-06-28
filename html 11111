@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রফেশনাল ল্যান্ডিং পেজ</title>
+    <style>
+        /* বেসিক রিসেট এবং ফন্ট */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        /* নেভিগেশন বার */
+        header {
+            background-color: #fff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        /* হিরো সেকশন */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 40px;
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            max-width: 1200px;
+            margin: 0 auto;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .hero-content {
+            flex: 1;
+            padding-right: 40px;
+        }
+
+        .hero-content h1 {
+            font-size: 42px;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #4b5563;
+            margin-bottom: 30px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .cta-btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* ফিচার সেকশন */
+        .features {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 32px;
+            color: #1e3a8a;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            font-size: 22px;
+            color: #1f2937;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #6b7280;
+        }
+
+        /* ফুটার */
+        footer {
+            background-color: #1f2937;
+            color: #9ca3af;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+        /* রেসপনসিভ ডিজাইন (মোবাইলের জন্য) */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 40px 20px;
+            }
+            .hero-content {
+                padding-right: 0;
+                margin-top: 30px;
+            }
+            .hero-content h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- নেভিগেশন সেকশন -->
+    <header>
+        <div class="logo">আমার ব্র্যান্ড</div>
+        <nav>
+            <a href="#">হোম</a>
+            <a href="#">ফিচার</a>
+            <a href="#">যোগাযোগ</a>
+        </nav>
+    </header>
+
+    <!-- হিরো সেকশন -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>আপনার ব্যবসাকে নিয়ে যান পরবর্তী স্তরে</h1>
+            <p>আমাদের আধুনিক এবং দ্রুতগতির সার্ভিস ব্যবহার করে আপনার কাস্টমারদের দিন সেরা অভিজ্ঞতা। আজই শুরু করুন কোনো ঝামেলা ছাড়াই।</p>
+            <a href="#" class="cta-btn">শুরু করুন ফ্রিতে</a>
+        </div>
+        <div class="hero-image">
+            <!-- আপনি এখানে আপনার নিজের ইমেজের লিংক বসাতে পারেন -->
+            <img src="https://placeholder.com" alt="Landing Page Illustration">
+        </div>
+    </section>
+
+    <!-- ফিচার সেকশন -->
+    <section class="features">
+        <h2>আমাদের বিশেষত্বসমূহ</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>সুপার ফাস্ট স্পিড</h3>
+                <p>আমাদের ল্যান্ডিং পেজগুলো অত্যন্ত দ্রুত লোড হয়, যা আপনার সেলস বৃদ্ধিতে সাহায্য করে।</p>
+            </div>
+            <div class="card">
+                <h3>১০০% রেসপনসিভ</h3>
+                <p>মোবাইল, ট্যাবলেট কিংবা কম্পিউটার—যেকোনো ডিভাইসে পেজটি সুন্দরভাবে ফিট হয়ে যাবে।</p>
+            </div>
+            <div class="card">
+                <h3>সহজ কাস্টমাইজেশন</h3>
+                <p>খুব সহজেই টেক্সট এবং কালার পরিবর্তন করে আপনার ব্র্যান্ডের সাথে মিলিয়ে নিতে পারবেন।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ফুটার সেকশন -->
+    <footer>
+        <p>&copy; 2026 আমার ব্র্যান্ড। সর্বস্বত্ব সংরক্ষিত।</p>
+    </footer>
+
+</body>
+</html>
